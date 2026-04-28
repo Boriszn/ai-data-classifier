@@ -1,0 +1,10 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python 
+# azure-monitor-opentelemetry 
+
+azure-functions
+numpy==1.26.4
+regex==2024.5.15
+fastembed
+azure-storage-file-share
+requests

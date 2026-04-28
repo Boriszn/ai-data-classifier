@@ -1,0 +1,43 @@
+{
+  "values": [
+    { "recordId": "en_pub",  "data": { "text": "Public brochure about a new service." } },
+    { "recordId": "en_int",  "data": { "text": "Internal note on team procedures and meeting routines." } },
+    { "recordId": "en_conf", "data": { "text": "Contract terms and pricing schedules not for external distribution." } },
+    { "recordId": "en_sens", "data": { "text": "Clinical case report for research use only, anonymized." } },
+
+    { "recordId": "de_pub",  "data": { "text": "Öffentliche Broschüre über ein neues Produkt." } },
+    { "recordId": "de_int",  "data": { "text": "Interne Notiz zu Teamabläufen und Besprechungsroutinen." } },
+    { "recordId": "de_conf", "data": { "text": "Vertragliche Konditionen und Preisstaffeln, nicht zur externen Weitergabe." } },
+    { "recordId": "de_sens", "data": { "text": "Klinischer Befundbericht für Forschungszwecke, anonymisiert." } },
+
+    { "recordId": "fr_pub",  "data": { "text": "Texte de site destiné au grand public." } },
+    { "recordId": "fr_int",  "data": { "text": "Note interne sur les procédures d’équipe." } },
+    { "recordId": "fr_conf", "data": { "text": "Conditions contractuelles et barèmes de prix non destinés à l’extérieur." } },
+    { "recordId": "fr_sens", "data": { "text": "Rapport clinique dédié à la recherche, anonymisé." } },
+
+    { "recordId": "es_pub",  "data": { "text": "Folleto público con información sobre un producto." } },
+    { "recordId": "es_int",  "data": { "text": "Nota interna sobre procesos y reuniones del equipo." } },
+    { "recordId": "es_conf", "data": { "text": "Términos de contrato y escalas de precios no destinados a terceros." } },
+    { "recordId": "es_sens", "data": { "text": "Informe clínico para investigación, anonimizado." } },
+
+    { "recordId": "it_pub",  "data": { "text": "Testo di sito web rivolto al pubblico." } },
+    { "recordId": "it_int",  "data": { "text": "Nota interna sulle procedure del team." } },
+    { "recordId": "it_conf", "data": { "text": "Condizioni contrattuali e listini riservati." } },
+    { "recordId": "it_sens", "data": { "text": "Referto clinico per uso di ricerca, anonimizzato." } },
+
+    { "recordId": "pt_pub",  "data": { "text": "Texto de website para o público em geral." } },
+    { "recordId": "pt_int",  "data": { "text": "Nota interna sobre procedimentos da equipe." } },
+    { "recordId": "pt_conf", "data": { "text": "Termos contratuais e tabelas de preços reservados." } },
+    { "recordId": "pt_sens", "data": { "text": "Relatório clínico para pesquisa, anonimizado." } },
+
+    { "recordId": "ru_pub",  "data": { "text": "Публичная брошюра о новом продукте." } },
+    { "recordId": "ru_int",  "data": { "text": "Внутренняя записка о процедурах команды." } },
+    { "recordId": "ru_conf", "data": { "text": "Условия договора и ценовые схемы, не для внешнего распространения." } },
+    { "recordId": "ru_sens", "data": { "text": "Клинический отчёт для исследовательских целей, анонимизированный." } },
+
+    { "recordId": "tr_pub",  "data": { "text": "Kamuya yönelik tanıtım broşürü." } },
+    { "recordId": "tr_int",  "data": { "text": "Ekip süreçleri ve toplantı düzeni hakkında iç not." } },
+    { "recordId": "tr_conf", "data": { "text": "Sözleşme koşulları ve fiyat listeleri, dış paylaşım için değildir." } },
+    { "recordId": "tr_sens", "data": { "text": "Araştırma amaçlı, anonimleştirilmiş klinik rapor." } }
+  ]
+}
